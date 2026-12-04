@@ -23,6 +23,14 @@
   .brand-logo{height:50px;width:auto;display:block}
   nav a{color:#dbe4f0;text-decoration:none;margin-left:20px;font-family:Arial,Helvetica,sans-serif;font-size:13px;letter-spacing:1px;text-transform:uppercase}
   nav a:hover{color:var(--gold-soft)}
+  nav a.board-btn{background:var(--gold);color:var(--navy);font-weight:bold;padding:9px 16px;border-radius:999px}
+  nav a.board-btn:hover{background:var(--gold-soft);color:var(--navy)}
+  .board-band{background:linear-gradient(90deg,var(--gold) 0%,var(--gold-soft) 100%);color:var(--navy);padding:26px 0}
+  .board-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  .board-band .txt b{font-size:21px;font-weight:normal}
+  .board-band .txt span{display:block;font-family:Arial,Helvetica,sans-serif;font-size:14px;letter-spacing:.4px}
+  .board-band a.go{background:var(--navy);color:#fff;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:14px;letter-spacing:1px;text-transform:uppercase;padding:12px 22px;border-radius:999px;white-space:nowrap}
+  .board-band a.go:hover{background:var(--navy2)}
   .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:74px 0 66px;text-align:center}
   .hero .logo{display:block;width:260px;max-width:72vw;height:auto;margin:0 auto 28px;border:1px solid var(--gold);border-radius:6px}
   .hero .kicker{font-family:Arial,Helvetica,sans-serif;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-soft)}
@@ -76,7 +84,7 @@
     <nav>
       <a href="#about">About</a>
       <a href="#businesses">Businesses</a>
-      <a href="board.html">Business Board</a>
+      <a class="board-btn" href="board.html">Business Board</a>
       <a href="#leadership">Leadership</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -89,6 +97,13 @@
     <div class="kicker">Junub Business Conglomerate 62</div>
     <h1>JBC-62 is your <em>listening partner</em>.</h1>
     <p>A coaching and motivation conglomerate building businesses that stand on their own — in South Sudan, and for South Sudanese leaders wherever they are.</p>
+  </div>
+</div>
+
+<div class="board-band">
+  <div class="wrap">
+    <div class="txt"><b>The Juba Business Board</b><span>This month: US$1 = 7,800 SSP — the exchange rate, inflation, and what they mean for your business.</span></div>
+    <a class="go" href="board.html">See the Board &rarr;</a>
   </div>
 </div>
 
